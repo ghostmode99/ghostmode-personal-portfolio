@@ -490,9 +490,9 @@ a:hover {
 
 .work-card-content {
   display: grid;
-  grid-template-columns: 1.2fr 0.8fr;
-  gap: 70px;
+  grid-template-columns: 1fr;
   padding: 38px 0;
+}
 }
 
 .work-index {
@@ -517,45 +517,6 @@ a:hover {
   max-width: 600px;
 }
 
-.work-detail {
-  color: var(--color-grey);
-  font-size: 14px;
-  line-height: 1.9;
-  max-width: 600px;
-}
-
-.work-evidence {
-  padding-left: 30px;
-  border-left: 1px solid var(--color-border);
-}
-
-.work-evidence h4 {
-  color: var(--color-white);
-  font-size: 15px;
-  font-weight: 500;
-  margin-bottom: 22px;
-}
-
-.work-evidence ul {
-  list-style: none;
-  padding: 0;
-  margin: 0;
-}
-
-.work-evidence li {
-  color: var(--color-grey);
-  font-size: 13px;
-  line-height: 1.8;
-  margin-bottom: 13px;
-  padding-left: 16px;
-  position: relative;
-}
-
-.work-evidence li::before {
-  content: "—";
-  position: absolute;
-  left: 0;
-  color: var(--color-accent);
 }
 
 .work-card-footer {
@@ -575,18 +536,17 @@ a:hover {
 @media (max-width: 760px) {
   .work-card {
     padding: 25px;
+    min-width: 0;
   }
 
   .work-card-content {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
     gap: 35px;
+    min-width: 0;
   }
 
-  .work-evidence {
-    padding-left: 0;
-    padding-top: 25px;
-    border-left: none;
-    border-top: 1px solid var(--color-border);
+  .work-main {
+    min-width: 0;
   }
 
   .work-main h3 {
@@ -608,7 +568,6 @@ a:hover {
     flex-direction: column;
   }
 }
-
 /* ==============================
    ENGINEERING JOURNAL
 ================================= */
