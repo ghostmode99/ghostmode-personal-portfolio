@@ -857,3 +857,41 @@ a:hover {
 .work-project-link:hover {
   color: var(--color-white);
 }
+
+/* CV SECTION */
+.cv-section {
+  padding: 80px 0;
+  border-top: 1px solid #292929;
+}
+
+.cv-content {
+  max-width: 650px;
+}
+
+.cv-content h2 {
+  font-size: 2rem;
+  margin: 12px 0;
+}
+
+.cv-content p:not(.section-label) {
+  color: #A1A1AA;
+  line-height: 1.7;
+  margin-bottom: 24px;
+}
+
+.cv-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #FFFFFF;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-decoration: none;
+  border-bottom: 1px solid #3978C6;
+  padding-bottom: 6px;
+  transition: color 0.2s ease;
+}
+
+.cv-link:hover {
+  color: #3978C6;
+}
